@@ -1,0 +1,4 @@
+interface:
+  display_name: "FLS iOS UI约束规范与提示词"
+  short_description: "从设计图输出逐元素约束标注、字体颜色参数、资源包和 SwiftUI 开发提示词"
+  default_prompt: "请使用 $fls-ios-ui-spec 测量我提供的设计图，输出约束标注、完整参数、资源整理结果和 SwiftUI 开发提示词。"

@@ -1,0 +1,8 @@
+{
+  "name": "fls-ios-ui-spec",
+  "display_name": "FLS iOS UI约束规范与提示词",
+  "description": "设计图逐元素测量、原图约束标注、资源整理与 SwiftUI 开发及验收提示词。",
+  "version": "1.0.0",
+  "updated": "2026-12-07",
+  "changes": "首次发布，整理测量、资源、交付与提示词规范，并提供交付检查工具。"
+}
